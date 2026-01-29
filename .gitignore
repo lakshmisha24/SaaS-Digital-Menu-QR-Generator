@@ -1,0 +1,14 @@
+# Virtual environment
+env/
+
+# Django
+db.sqlite3
+media/
+__pycache__/
+*.pyc
+
+# Images / generated QR codes
+*.png
+
+# OS
+.DS_Store
